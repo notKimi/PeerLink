@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfd-peerlink"
+version = "0.1.0"
+description = "Certificate-bound heartbeats, request/reply messages and resumable file transfer between paired machines"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["fastapi>=0.100,<1"]
+
+[project.optional-dependencies]
+server = ["uvicorn>=0.30,<1"]
+test = ["pytest>=8", "cryptography>=43", "uvicorn>=0.30,<1", "httpx>=0.28,<0.29"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
