@@ -1,4 +1,4 @@
-# CFD PeerLink
+# PeerLink
 
 PeerLink lets an application talk to a machine that connects back to it. The worker sends a heartbeat with its status, polls for messages and file transfers, and returns replies over mutually authenticated HTTPS. The controller can tell when a worker goes quiet and can resume an interrupted upload from the worker's recorded offset.
 
@@ -18,7 +18,7 @@ Put the Caddy executable on your PATH or set `PEERLINK_CADDY` to its full path. 
 Run the unit tests with `python -m pytest`. To install the library from the published source tag in another project, use
 
 ```sh
-python -m pip install "cfd-peerlink @ git+https://github.com/notKimi/cfd-peerlink.git@v0.1.0"
+python -m pip install "cfd-peerlink @ git+https://github.com/notKimi/PeerLink.git@v0.1.0"
 ```
 
 ## What travels over the link
